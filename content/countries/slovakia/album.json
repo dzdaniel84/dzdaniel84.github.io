@@ -1,0 +1,46 @@
+{
+  "name": "Slovakia",
+  "page": "country-slovakia.html",
+  "hide_captions": true,
+  "presentation": {
+    "chapters": [
+      {
+        "title": "Bratislava",
+        "photoIds": [
+          "slovakia-bratislava-008",
+          "slovakia-bratislava-012",
+          "slovakia-bratislava-016",
+          "slovakia-bratislava-019",
+          "slovakia-bratislava-023",
+          "slovakia-bratislava-025",
+          "slovakia-bratislava-030",
+          "slovakia-bratislava-034",
+          "slovakia-bratislava-037",
+          "slovakia-bratislava-044",
+          "slovakia-bratislava-045",
+          "slovakia-bratislava-050",
+          "slovakia-bratislava-052",
+          "slovakia-bratislava-058",
+          "slovakia-bratislava-065",
+          "slovakia-bratislava-069",
+          "slovakia-bratislava-071",
+          "slovakia-bratislava-077",
+          "slovakia-bratislava-086",
+          "slovakia-bratislava-087",
+          "slovakia-bratislava-093",
+          "slovakia-bratislava-095",
+          "slovakia-bratislava-098",
+          "slovakia-bratislava-102",
+          "slovakia-bratislava-108",
+          "slovakia-bratislava-113",
+          "slovakia-bratislava-127",
+          "slovakia-bratislava-135",
+          "slovakia-bratislava-136",
+          "slovakia-bratislava-146"
+        ]
+      }
+    ]
+  },
+  "cover": "slovakia-bratislava-086.webp",
+  "cover_position": "50% 50%"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Finland",
+  "page": "country-finland.html",
+  "hide_captions": true,
+  "presentation": {
+    "chapters": [
+      {
+        "title": "Helsinki",
+        "photoIds": [
+          "finland-helsinki-006",
+          "finland-helsinki-008",
+          "finland-helsinki-015",
+          "finland-helsinki-019",
+          "finland-helsinki-022",
+          "finland-helsinki-027",
+          "finland-helsinki-029",
+          "finland-helsinki-031",
+          "finland-helsinki-037",
+          "finland-helsinki-041",
+          "finland-helsinki-044",
+          "finland-helsinki-047",
+          "finland-helsinki-050",
+          "finland-helsinki-051",
+          "finland-helsinki-058",
+          "finland-helsinki-066",
+          "finland-helsinki-069",
+          "finland-helsinki-070",
+          "photos-b283d951-5288-4e3f-add5-29173d19fffc",
+          "finland-helsinki-075",
+          "finland-helsinki-081",
+          "finland-helsinki-086",
+          "finland-helsinki-089",
+          "finland-helsinki-093",
+          "finland-helsinki-098",
+          "finland-helsinki-101",
+          "finland-helsinki-104",
+          "finland-helsinki-109",
+          "finland-helsinki-113",
+          "finland-helsinki-115"
+        ]
+      }
+    ]
+  },
+  "cover": "finland-helsinki-081.webp",
+  "cover_position": "50% 50%"
+}

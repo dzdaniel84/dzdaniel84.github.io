@@ -1,0 +1,46 @@
+{
+  "name": "Brazil",
+  "page": "country-brazil.html",
+  "hide_captions": true,
+  "presentation": {
+    "chapters": [
+      {
+        "title": "São Paulo",
+        "photoIds": [
+          "brazil-sao-paulo-014",
+          "brazil-sao-paulo-021",
+          "brazil-sao-paulo-026",
+          "brazil-sao-paulo-039",
+          "brazil-sao-paulo-048",
+          "brazil-sao-paulo-056",
+          "brazil-sao-paulo-065",
+          "brazil-sao-paulo-071",
+          "brazil-sao-paulo-084",
+          "brazil-sao-paulo-094",
+          "brazil-sao-paulo-131",
+          "brazil-sao-paulo-139",
+          "brazil-sao-paulo-150",
+          "brazil-sao-paulo-155",
+          "brazil-sao-paulo-158",
+          "brazil-sao-paulo-168",
+          "brazil-sao-paulo-179",
+          "brazil-sao-paulo-187",
+          "brazil-sao-paulo-194",
+          "brazil-sao-paulo-198",
+          "brazil-sao-paulo-204",
+          "brazil-sao-paulo-210",
+          "brazil-sao-paulo-215",
+          "brazil-sao-paulo-225",
+          "brazil-sao-paulo-232",
+          "brazil-sao-paulo-242",
+          "brazil-sao-paulo-253",
+          "brazil-sao-paulo-263",
+          "brazil-sao-paulo-284",
+          "brazil-sao-paulo-296"
+        ]
+      }
+    ]
+  },
+  "cover": "brazil-sao-paulo-139.webp",
+  "cover_position": "50% 50%"
+}

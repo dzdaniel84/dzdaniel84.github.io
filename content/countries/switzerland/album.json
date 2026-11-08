@@ -1,0 +1,46 @@
+{
+  "name": "Switzerland",
+  "page": "country-switzerland.html",
+  "cover": "switzerland-zurich-082.webp",
+  "cover_position": "50% 50%",
+  "hide_captions": true,
+  "presentation": {
+    "chapters": [
+      {
+        "title": "Zurich",
+        "photoIds": [
+          "switzerland-zurich-007",
+          "switzerland-zurich-011",
+          "switzerland-zurich-017",
+          "switzerland-zurich-019",
+          "switzerland-zurich-021",
+          "switzerland-zurich-028",
+          "switzerland-zurich-031",
+          "switzerland-zurich-033",
+          "switzerland-zurich-034",
+          "switzerland-zurich-036",
+          "switzerland-zurich-038",
+          "switzerland-zurich-040",
+          "switzerland-zurich-044",
+          "switzerland-zurich-045",
+          "switzerland-zurich-048",
+          "switzerland-zurich-051",
+          "switzerland-zurich-052",
+          "switzerland-zurich-053",
+          "switzerland-zurich-057",
+          "switzerland-zurich-060",
+          "switzerland-zurich-062",
+          "switzerland-zurich-067",
+          "switzerland-zurich-069",
+          "switzerland-zurich-074",
+          "switzerland-zurich-077",
+          "switzerland-zurich-081",
+          "switzerland-zurich-082",
+          "switzerland-zurich-086",
+          "switzerland-zurich-088",
+          "switzerland-zurich-090"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "Czechia",
+  "page": "country-czechia.html",
+  "hide_captions": true,
+  "presentation": {
+    "chapters": [
+      {
+        "title": "Prague",
+        "photoIds": [
+          "czechia-prague-001",
+          "czechia-prague-016",
+          "czechia-prague-020",
+          "czechia-prague-032",
+          "czechia-prague-038",
+          "czechia-prague-049",
+          "czechia-prague-064",
+          "czechia-prague-074",
+          "czechia-prague-082",
+          "czechia-prague-087",
+          "czechia-prague-094",
+          "czechia-prague-117",
+          "czechia-prague-123",
+          "czechia-prague-130",
+          "czechia-prague-145",
+          "czechia-prague-152",
+          "czechia-prague-171",
+          "czechia-prague-190",
+          "czechia-prague-195",
+          "czechia-prague-203",
+          "czechia-prague-219",
+          "czechia-prague-236",
+          "czechia-prague-261",
+          "czechia-prague-282",
+          "czechia-prague-286",
+          "czechia-prague-303",
+          "czechia-prague-316",
+          "czechia-prague-318",
+          "czechia-prague-385",
+          "czechia-prague-395"
+        ]
+      },
+      {
+        "title": "Brno",
+        "photoIds": [
+          "czechia-brno-001",
+          "czechia-brno-002",
+          "czechia-brno-003",
+          "czechia-brno-004",
+          "czechia-brno-006",
+          "czechia-brno-007",
+          "czechia-brno-010",
+          "czechia-brno-012",
+          "czechia-brno-013",
+          "czechia-brno-015",
+          "czechia-brno-017",
+          "czechia-brno-018",
+          "czechia-brno-020",
+          "czechia-brno-023",
+          "czechia-brno-025",
+          "czechia-brno-029",
+          "czechia-brno-030",
+          "czechia-brno-034",
+          "czechia-brno-035",
+          "czechia-brno-036",
+          "czechia-brno-040",
+          "czechia-brno-041",
+          "czechia-brno-044",
+          "czechia-brno-046",
+          "czechia-brno-047",
+          "czechia-brno-050",
+          "czechia-brno-054",
+          "czechia-brno-055",
+          "czechia-brno-058",
+          "czechia-brno-060"
+        ]
+      }
+    ]
+  },
+  "cover": "czechia-prague-195.webp",
+  "cover_position": "50% 50%"
+}
