@@ -1,0 +1,67 @@
+{
+  "title": "At Street Level",
+  "category": "At Street Level",
+  "label": "",
+  "description": "When I arrive in a city I don’t know, I like to take my camera and walk through its oldest neighborhoods. Like the pit of a stone fruit, these neighborhoods contain valuable information about what a city was like in its earliest days before the sands of time shifted each city into the modern metropolises we recognize them as today. Few of these parachronistic buildings meet modern building code standards (and none likely are efficient uses of real estate), but their sooty and pockmarked walls are filled with the memories of people long gone.\n\nAs I stroll around, I begin picturing the people who lived in each location long ago. Long before a building got turned into a souvenir rubber duck store, Airbnb, or upscale coffee shop, it was someone's abode or small business. Someone once stood at that window and watched a neighbor come home. Someone walked this same crooked street every morning and thought nothing of it. I wonder what they would recognize now, and whether the things I stop to photograph are things they would have noticed at all.",
+  "page": "at-street-level.html",
+  "cover": "photos-8257d5f3-db36-418d-9728-6208ae7b6d65.jpg",
+  "featured": true,
+  "listed": true,
+  "featured_order": -1,
+  "template": "templates/street-level-gallery.html",
+  "series": {
+    "layout": "sequence",
+    "notes": {
+      "photos-36c29745-66e2-4b06-8d35-a92f9344be17": {
+        "title": "York",
+        "caption": "Walking through York's narrow alleyways lined on both sides with old British shopfronts, I had a hard time believing this was the same old Roman frontier town where Constantine was crowned Emperor in 306 AD! (I know a lot has changed in 1,700+ years, but still.) Its walkable streets were packed with gift shops and restaurants, which felt surprisingly familiar after spending time in its much larger namesake across the pond. One other thing I noticed Old York and New York shared: both leave their trash (rubbish in the UK) in giant bags on the street instead of in bins!",
+        "section": "Arrival"
+      },
+      "photos-c3f14c03-48e5-4efc-86b3-a065a66c8be5": {
+        "title": "Singapore",
+        "caption": "Most old buildings in Singapore have a covered walkway built into their façade called a \"five-foot way\". After getting caught in one too many rainstorms myself and wilting in Singapore's humidity, I grew to appreciate their presence greatly. The brainchild of its first governor, Stamford Raffles, these arcades hosted generations of hawkers, cafe tables, and merchants. With Singapore's redevelopment in the 1960s, few of these buildings are left, and most are concentrated in carefully preserved neighborhoods scattered around the city center. I found their juxtaposition next to Singapore's magnificent high rises extremely jarring, and a lovely reminder of the city's humble mercantile roots.",
+        "section": "Turns"
+      },
+      "photos-0e4b9ccb-fa49-44b1-9572-862c03fc4e59": {
+        "title": "Istanbul",
+        "caption": "The rapid proliferation of English as the default lingua franca of the world was pretty startling to me at times. In the neighborhoods around the Hagia Sophia in the most touristy part of town, I often found myself so enveloped in English signage it was easy to forget I was in a foreign country! In this photo above, can you spot any Turkish signage? (Hint- there is none.)",
+        "section": "Turns"
+      },
+      "photos-08f8d1c3-df19-4f9f-8cc8-fa87b34b7da6": {
+        "title": "Athens",
+        "caption": "Before its re-establishment as the capitol of the recently formed Kingdom of Greece in 1832, Athens had dwindled from its heights as an independent city state of hellenic era fame to a rural backwater town of 5000 people. Its oldest extant neighborhoods (Plaka and Monastiraki), which date to this era, still give the appearance of a quaint farming village perched oddly askew on a hillside in the center of a giant urban grid packed to to the brim with 8 story concrete towers built during the Antiparochi era of the 1970s. Walking along these old neighborhoods at dawn, I couldn't help but be distracted by the ubiquitous appearance of graffitti on almost all of the historic buildings! The lack of Greek characters on most of the graffiti made me wonder if it was mostly locals or tourists who were drawing on all of this mess.",
+        "section": "Turns"
+      },
+      "japan-049": {
+        "title": "Kyoto",
+        "caption": "The best way to avoid the crowds and have one of the most widely photographed streets in the world to yourself? Arrive on the scene at 4:30am! Wandering around a completely deserted  old town of Kyoto was such a surreal experience- you could almost feel yourself being transported hundreds of years in the past to the capital of the old Shogunate. Starting around 7, the shopkeepers began opening up their stores, and within an hour the street was back to its usual busy, selfie-crowd drawing, self.",
+        "section": "Turns"
+      },
+      "photos-4744249d-13c3-4d98-b46c-c9684ff891ec": {
+        "title": "Bergen",
+        "caption": "Can you believe the above photograph was taken at almost 11pm? Exploring the cities close to the arctic circle was a surreal experience. Night never truly came, and the cities emptied out into a perpetually liminal twilight. In order to keep my circadian clock somewhat in rhythm, I learned to close the blackout curtains and try to go to sleep by 1am. Watching the sun rise back up immediately after you go to bed was a very dejecting insomniatic experience.",
+        "section": "After dark"
+      },
+      "photos-4a37cf12-513c-4a6f-af26-cc2b3a0466e1": {
+        "title": "Taipei",
+        "caption": "The street pictured above, Dihua Street, has one of the largest concentrations of pre-WWII architecture in Taipei. Much of the old town had been torn down for housing in the aftermath of the Nationalist retreat to Taiwan, but the rows of old brick architecture along Dihua Street still mostly survive! The small street level brick façades here are a rarity in East Asia, a part of the world famous for its monumental cyberpunk-ish apartment buildings and indoor malls. If it weren't for the Chinese lanterns, motorcycles, and five-foot ways (a feature also shared with old streets in similarly wet and humid Singapore, Penang, and Kuala Lumpur), most of these façades won't look that out of place along Main Street, USA.",
+        "section": "After dark"
+      },
+      "photos-58222190-1e08-4a05-b342-61e966fd55f3": {
+        "title": "Tokyo",
+        "caption": "I feel like any collection of photographs of streetscapes would not be complete without a framed shot of a lantern along a quaint street in Tokyo's Golden Gai. For all of its reputation as a quintessentially Japanese nightlife spot, almost all the visitors I saw here were tourists (and obnoxiously loud drunk Anglosphere tourists, as it were). It seemed to me that most younger Tokyoites looking for nightlife headed west to neighborhoods like Shimo-Kitazawa instead.",
+        "section": "After dark"
+      },
+      "photos-e6f59d5e-269f-4169-b012-db7177d27957": {
+        "title": "Kanazawa",
+        "caption": "Kyoto isn't the only major Japanese city with a large intact historic city center! The streets of the Higashi Chaya district of Kanazawa have all of the charm of Kyoto's Kiyomizu-dera area, with a fraction of the crowds. I was delighted at the opportunity to experience this neighborhood alone one extremely rainy evening. Had it not been for the fact that the waterproofing on my jacket was beginning to fail and I was standing by my tripod shivering in the frigid cold, it would've been the most perfectly enjoyable night!",
+        "section": "After dark"
+      },
+      "macau-002": {
+        "title": "Macao",
+        "caption": "Remnants of almost five centuries of Portuguese administration, the city center of Macau looked almost as if someone sucked up part of the Chiado in Lisbon and dropped it in the middle of East Asia. Walking through the Praça do Tap Seac, I even stumbled upon a Christmas Market, just like in Europe! Some traditions don't die out even as the times change.",
+        "section": "Photo essay"
+      }
+    }
+  }
+}

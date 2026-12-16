@@ -10,7 +10,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-from sync_content import ContentError, album_presentation, image_size, sync
+from sync_content import ContentError, album_presentation, image_size, series_presentation, sync
 
 
 class ContentSyncTests(unittest.TestCase):
@@ -46,6 +46,99 @@ class ContentSyncTests(unittest.TestCase):
 
     def data(self):
         return json.loads((self.root / 'generated/content.json').read_text())
+
+    def test_removed_gallery_prunes_generated_pages_but_preserves_authored_files(self):
+        folder = self.folder()
+        self.photo(folder)
+        self.csv(folder, [dict(filename='city view.png', location='Paris', country='France')])
+        sync(self.root)
+        generated = self.root / 'gallery-night-walks.html'
+        preview = self.root / 'gallery-night-walks/index.html'
+        country = self.root / 'world-albums/france/index.html'
+        self.assertTrue(generated.exists())
+        self.assertTrue(preview.exists())
+        self.assertTrue(country.exists())
+        # Match an alias created by the old compiler, including one whose source is gone.
+        from routes import redirect_html
+        for route, source in [('france', 'country-france.html'), ('country-albums', 'world-albums.html'),
+                              ('deleted-country', 'country-deleted-country.html')]:
+            path = self.root / route / 'index.html'
+            path.parent.mkdir()
+            path.write_text(redirect_html(source))
+        authored = self.root / 'my-notes/index.html'
+        authored.parent.mkdir()
+        authored.write_text('<html><body>Private authored page</body></html>')
+        extra = preview.parent / 'keep.txt'
+        extra.write_text('Keep this file')
+        shutil.rmtree(folder)
+        sync(self.root)
+        for path in [generated, preview, country, self.root / 'country-france.html',
+                     self.root / 'france', self.root / 'country-albums', self.root / 'deleted-country']:
+            self.assertFalse(path.exists(), str(path))
+        self.assertTrue(authored.exists())
+        self.assertTrue(extra.exists())
+        sync(self.root)
+        self.assertTrue(authored.exists())
+
+    def test_renamed_gallery_prunes_the_old_route(self):
+        folder = self.folder()
+        self.photo(folder)
+        self.csv(folder, [dict(filename='city view.png', location='Paris', country='France')])
+        sync(self.root)
+        (folder / 'gallery.json').write_text(json.dumps(dict(page='new-gallery.html')))
+        sync(self.root)
+        self.assertFalse((self.root / 'gallery-night-walks.html').exists())
+        self.assertFalse((self.root / 'gallery-night-walks/index.html').exists())
+        self.assertTrue((self.root / 'new-gallery/index.html').exists())
+        self.assertTrue((self.root / 'world-albums/france/index.html').exists())
+
+    def test_series_pairs_require_adjacent_photos_and_a_shared_caption(self):
+        notes = {i: dict(title=i, caption='Individual caption', section='Interiors') for i in ['one', 'two', 'three']}
+        pair = dict(photoIds=['one', 'two'], title='Comparison', caption='Shared caption')
+        config = dict(layout='sequence', notes=notes, pairs=[pair])
+        self.assertEqual(series_presentation(config, list(notes))['pairs'], [pair])
+        for invalid in [dict(pair, photoIds=['one', 'three']), dict(pair, photoIds=['one', 'one']),
+                        dict(pair, caption=''), dict(pair, photoIds=['one', 'missing'])]:
+            with self.subTest(pair=invalid), self.assertRaises(ContentError):
+                series_presentation(dict(config, pairs=[invalid]), list(notes))
+        with self.assertRaises(ContentError):
+            series_presentation(dict(config, pairs=[pair, pair]), list(notes))
+
+    def test_series_notes_validate_membership_and_required_editorial_text(self):
+        note = dict(title='Street face', caption='A threshold in Paris.', section='Thresholds')
+        valid = dict(layout='typology', notes={'one': note})
+        self.assertEqual(series_presentation(valid, ['one']), valid)
+        for invalid in (dict(layout='masonry', notes={'one': note}),
+                        dict(layout='sequence', notes={'other': note}),
+                        dict(layout='sequence', notes={'one': dict(note, caption=' ')}),
+                        dict(layout='sequence', notes=[])):
+            with self.subTest(config=invalid), self.assertRaises(ContentError):
+                series_presentation(invalid, ['one'])
+
+    def test_series_card_and_template_keep_shared_photo_text(self):
+        folder = self.folder()
+        self.photo(folder)
+        self.csv(folder, [dict(filename='city view.png', location='Paris', country='France', description='Original description')])
+        sync(self.root)
+        original = self.data()['photos'][0]
+        shutil.copy2(ROOT / 'templates/series-gallery.html', self.root / 'templates/series-gallery.html')
+        series = dict(layout='sequence', notes={original['id']: dict(title='Editorial title', caption='Editorial caption', section='First section')})
+        config = dict(template='templates/series-gallery.html', series=series, featured=False, listed=True)
+        (folder / 'gallery.json').write_text(json.dumps(config))
+        sync(self.root)
+        data = self.data()
+        self.assertEqual(data['galleries'][0]['series'], series)
+        self.assertTrue(data['galleries'][0]['listed'])
+        self.assertFalse(data['galleries'][0]['featured'])
+        self.assertEqual(data['photos'][0]['title'], original['title'])
+        self.assertEqual(data['photos'][0]['description'], 'Original description')
+        page = (self.root / 'gallery-night-walks.html').read_text()
+        self.assertIn('data-series="true"', page)
+        self.assertIn('id="series-related"', page)
+        config['listed'] = 'yes'
+        (folder / 'gallery.json').write_text(json.dumps(config))
+        with self.assertRaisesRegex(ContentError, 'listed must be true or false'):
+            sync(self.root)
 
     def test_r2_manifest_builds_gallery_without_local_photos_or_thumbnail_cache(self):
         folder = self.folder()

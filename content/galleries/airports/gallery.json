@@ -5,7 +5,8 @@
   "description": "Airport terminals and architecture from my travels.",
   "page": "airports.html",
   "cover": "airport-01-ord.jpeg",
-  "featured": true,
+  "featured": false,
   "featured_order": 1.5,
-  "template": "templates/airports.html"
+  "template": "templates/airports.html",
+  "listed": true
 }

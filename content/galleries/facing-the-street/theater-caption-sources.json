@@ -1,0 +1,59 @@
+{
+  "reviewed": "2026-11-12",
+  "note": "Historical facts are supported by the linked theater, preservation, library and historical-society sources. Descriptions of visible facade details also refer to the selected photographs; they do not assert that every pictured feature is original.",
+  "photos": {
+    "photos-6b2a63a7-a5e7-4338-88d9-0cf1511ed050": {
+      "title": "Lensic marquee",
+      "caption": "Opened in 1931 for movies and vaudeville, the Lensic brought a Spanish-style movie palace to Santa Fe. Its sculpted crest, intricate parapet and small decorative openings turn the broad stucco facade into an elaborate frame for the marquee.",
+      "sources": [
+        "https://lensic.org/lensic-history/"
+      ]
+    },
+    "photos-32374d8b-4686-4981-aab6-6bb5cf94cd4e": {
+      "title": "Elsinore Theatre",
+      "caption": "The Elsinore opened in 1926 for silent films and vaudeville, taking its name from the castle in Shakespeare’s Hamlet. Its Gothic and Tudor influences appear in pointed stained-glass windows, pale tracery and a tower-like central facade above the marquee.",
+      "sources": [
+        "https://elsinoretheatre.com/our-history/",
+        "https://www.oregonencyclopedia.org/articles/elsinore_theater/"
+      ]
+    },
+    "photos-76c1fe13-f39a-4893-959b-e7884452f436": {
+      "title": "Boulder Theater",
+      "caption": "Boulder Theater took its Art Deco form in 1936, succeeding the Curran Opera House on this site. Vertical panels of multicolored terracotta spread into fan-shaped sunbursts above the projecting marquee, bringing vivid color and upward movement to the stucco facade.",
+      "sources": [
+        "https://sah-archipedia.org/buildings/CO-01-BL04.3",
+        "https://museumofboulder.org/time/"
+      ]
+    },
+    "photos-d95c6b5d-000e-4a36-9ede-61464d13f40e": {
+      "title": "Tower Theatre",
+      "caption": "Opened in 1940, Bend’s Tower Theatre uses Streamline Moderne geometry to draw attention from the street. Its namesake sign rises roughly 40 feet above the building; neon originally traced a continuous route down the facade, across the marquee and toward the entrance.",
+      "sources": [
+        "https://www.towertheatre.org/about/historical-images",
+        "https://www.oregonencyclopedia.org/articles/tower-theater/"
+      ]
+    },
+    "photos-9b5ba48e-23b3-484e-95a8-5d00d9fb42fe": {
+      "title": "Nickelodeon",
+      "caption": "The Nickelodeon opened in 1969 in a former bakery, with a cinema designed by architect John Elphick. Its low white-brick frontage and compact projecting marquee offer a modest counterpoint to the ornate movie palaces elsewhere in this series.",
+      "sources": [
+        "https://history.santacruzpl.org/omeka/items/show/10937"
+      ]
+    },
+    "united-states-portland-006": {
+      "title": "Star at twilight",
+      "caption": "Opened as the Princess in 1911 and renamed the Star in 1939, this small theater later hosted burlesque, adult films and live music. A curved brick parapet and arched upper window frame the entrance, while red neon makes the projecting marquee the focus after dark.",
+      "sources": [
+        "https://www.oregonencyclopedia.org/articles/star-theater/"
+      ]
+    },
+    "photos-c21b80fd-bfea-4356-ac1c-ae1bd3af554c": {
+      "title": "Saenger at dusk",
+      "caption": "Emile Weil designed Mobile’s Saenger for silent movies and vaudeville; it opened in 1927. Its French Renaissance ornament includes a sculpted arch above the entrance and urns along the parapet, giving the brick frontage the theatrical grandeur of a palace.",
+      "sources": [
+        "https://www.regionsarena.com/saenger-theatre/history-of-the-saenger-theatre",
+        "https://www.hmdb.org/m.asp?m=86503"
+      ]
+    }
+  }
+}

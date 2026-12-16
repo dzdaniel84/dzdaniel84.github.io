@@ -1,0 +1,92 @@
+{
+  "title": "Rooms for Looking Up",
+  "category": "Rooms for Looking Up",
+  "label": "INTERIORS / LIGHT / QUIET",
+  "description": "Civic halls, shopping arcades, places of worship: very different buildings can invite the same instinct to look up. These photographs follow light, structure and ornament through domes, vaults, galleries and quieter corners, exploring how interiors give a space its character and scale.",
+  "page": "rooms-for-looking-up.html",
+  "cover": "photos-59bbcac2-a06c-415b-b8b0-d32d1657b608.jpg",
+  "featured": true,
+  "listed": true,
+  "featured_order": -2,
+  "template": "templates/rooms-gallery.html",
+  "series": {
+    "layout": "sequence",
+    "notes": {
+      "photos-b85b446d-e940-444b-8719-8f7bd4d9d54b": {
+        "title": "Coffers and figures",
+        "caption": "The ceiling grid curves over carved figures, arches and high windows.",
+        "section": "Looking up"
+      },
+      "photos-2cd0ba17-750f-4f18-b713-eda1f3be6e5a": {
+        "title": "Stone ribs, blue glass",
+        "caption": "Branching stonework draws the eye toward a blue rose window.",
+        "section": "Looking up"
+      },
+      "photos-b1f877ad-d06e-4b12-9df7-4f9288edc137": {
+        "title": "Red vault",
+        "caption": "Gold-edged ribs cross the red ceiling between the windows.",
+        "section": "Looking up"
+      },
+      "photos-7245e65c-7cda-45da-b757-255bae163b37": {
+        "title": "Windows around the dome",
+        "caption": "A ring of windows lights the upper walls above a circle of arches.",
+        "section": "Looking up"
+      },
+      "photos-3c462dcf-b714-4b91-bce6-12abe59abaff": {
+        "title": "Pipes and planes",
+        "caption": "An organ rises between pale angular walls and suspended rectangular lights.",
+        "section": "Built for sound"
+      },
+      "photos-59bbcac2-a06c-415b-b8b0-d32d1657b608": {
+        "title": "Utah State Capitol",
+        "caption": "Painted murals, marble arches and a ring of windows frame the illuminated dome of the Utah State Capitol.",
+        "section": "Entering the room"
+      },
+      "photos-dc7995ee-b9ef-437b-954a-38a488ec6df1": {
+        "title": "Hagia Sophia",
+        "caption": "Warm light traces the galleries and layered arches beneath Hagia Sophia’s dome.",
+        "section": "Looking up"
+      },
+      "photos-633b733b-abe3-4011-b7bc-431e6fa32d06": {
+        "title": "A glass canopy",
+        "caption": "Painted ironwork frames a glass dome and the long glazed roof of a Leeds shopping arcade.",
+        "section": "Looking up"
+      },
+      "photos-7cd46378-5d75-435f-a444-15778c9e4615": {
+        "title": "Three blue ovals",
+        "caption": "Three blue oval panels span an intricately patterned ceiling, framed by pale stone and gilded details.",
+        "section": "Looking up"
+      },
+      "united-kingdom-york-005": {
+        "title": "A roof of timber",
+        "caption": "Exposed timber trusses repeat above the hall, their dark beams set against pale plaster.",
+        "section": "Looking up"
+      },
+      "photos-d9ef64d6-7c0c-4333-b683-4c29782a28f8": {
+        "title": "Luxembourg organ",
+        "caption": "Carved ornament gathers beneath the organ pipes, framed by stone ribs and tall windows.",
+        "section": "Interiors"
+      },
+      "mexico-106": {
+        "title": "Museo Nacional de Arte",
+        "caption": "Painted ceiling panels and ornate ironwork frame the staircase at Mexico City’s Museo Nacional de Arte.",
+        "section": "Interiors"
+      },
+      "turkey-istanbul-007": {
+        "title": "A mosque dome",
+        "caption": "Patterns spread across the dome and surrounding arches, with a ring of windows lighting the interior.",
+        "section": "Interiors"
+      }
+    },
+    "pairs": [
+      {
+        "photoIds": [
+          "photos-d9ef64d6-7c0c-4333-b683-4c29782a28f8",
+          "photos-3c462dcf-b714-4b91-bce6-12abe59abaff"
+        ],
+        "title": "Organs in Luxembourg and Montreal",
+        "caption": "An ornate organ suspended among stone vaults in Luxembourg; a geometric organ case framed by pale walls in Montreal. Two very different settings for the same instrument."
+      }
+    ]
+  }
+}

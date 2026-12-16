@@ -1,0 +1,62 @@
+{
+  "title": "American Towns and Cities",
+  "category": "American Towns and Cities",
+  "label": "STREETS / WATERFRONTS / EVERYDAY LIFE",
+  "description": "Storefronts, side streets, waterfronts, and public spaces in America’s smaller cities and towns.",
+  "page": "american-towns-and-cities.html",
+  "cover": "photos-fa0ed76d-f133-490d-9a6d-38e84d9222e8.jpg",
+  "featured": true,
+  "listed": true,
+  "featured_order": -0.5,
+  "template": "templates/series-gallery.html",
+  "series": {
+    "layout": "sequence",
+    "notes": {
+      "photos-fa0ed76d-f133-490d-9a6d-38e84d9222e8": {
+        "title": "Kalispell",
+        "caption": "Brick storefronts, striped awnings and parked cars line the street beneath an overcast sky.",
+        "section": "Around town"
+      },
+      "photos-1ed93bd0-3418-4f22-80ad-4f0bb3be418a": {
+        "title": "Bend",
+        "caption": "Evening light falls across alley murals and a blue camper beneath overhead wires.",
+        "section": "Around town"
+      },
+      "photos-138ed5b4-74ed-45eb-8a04-d193cf0bc388": {
+        "title": "Baton Rouge",
+        "caption": "Bare trees and parked cars frame a brick commercial building with a colorful Baton Rouge mural.",
+        "section": "Around town"
+      },
+      "photos-642c2279-84bc-4871-ba40-45fe7a060795": {
+        "title": "South Bend",
+        "caption": "A domed civic building, a monument and tall offices meet at a quiet downtown intersection.",
+        "section": "Around town"
+      },
+      "photos-9c6a1d14-6d82-4727-80c9-81897bac05f0": {
+        "title": "Mobile",
+        "caption": "A pedestrian crosses beneath glowing signs and a purple evening sky, with towers rising beyond the block.",
+        "section": "Around town"
+      },
+      "photos-e38e809b-ebff-4d72-a1ea-2057b42c05d6": {
+        "title": "Bar Harbor",
+        "caption": "A rust-colored work barge and floating docks sit in calm water beneath an autumn shoreline.",
+        "section": "Around town"
+      },
+      "photos-8470f15c-11da-481c-bea4-ce84653790d2": {
+        "title": "Eureka",
+        "caption": "A turquoise vintage car carrying bright kayaks turns across a downtown crosswalk.",
+        "section": "Around town"
+      },
+      "photos-80781f62-4ae7-433d-8489-2dbdc98ef7be": {
+        "title": "Boulder",
+        "caption": "People wait beside rainbow-painted crossings at the entrance to a leafy pedestrian street.",
+        "section": "Around town"
+      },
+      "photos-ba3fd1c7-e7a1-49c2-9dd1-638085eb5fd7": {
+        "title": "Santa Fe",
+        "caption": "A quiet street curves between adobe walls and snow-dusted trees.",
+        "section": "Around town"
+      }
+    }
+  }
+}

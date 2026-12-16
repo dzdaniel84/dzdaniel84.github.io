@@ -1,10 +1,3 @@
-// Keep saved prototype URLs useful while presenting clean directory URLs.
-if (location.pathname.endsWith('.html') && !location.pathname.endsWith('/404.html')) {
- const name = location.pathname.split('/').pop().slice(0,-5);
- const slug = name.startsWith('country-') ? name.slice(8) : ({photography:'albums','world-albums':'country-albums',work:'about'}[name] || name);
- const path = name === 'index' ? '/' : '/' + slug + '/';
- location.replace(path + location.search + (location.hash || (name === 'work' ? '#engineering' : '')));
-}
 // Keep phone navigation compact without hiding links when JavaScript is unavailable.
 function initNavigation(){
  const header=document.querySelector('.site-header'),button=document.querySelector('.menu-toggle'),nav=document.querySelector('#main-navigation');

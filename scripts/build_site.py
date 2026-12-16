@@ -13,9 +13,9 @@ from xml.etree import ElementTree as ET
 
 from sync_content import ROOT, sync
 from photo_assets import PhotoAssets
-from routes import clean_catalog, clean_html, output_path, public_route, redirect_html, legacy_routes
+from routes import clean_catalog, clean_html, output_path, public_route, redirect_html, AUTHORED_PAGES
 
-PAGES = ('index.html', 'about.html', 'photography.html', 'world-albums.html', 'work.html', '404.html')
+PAGES = AUTHORED_PAGES
 RUNTIME = ('theme.js', 'theme.css', 'app.js', 'atlas-overview.js', 'navigation.js', 'about.js', 'fonts.css', 'style.css', 'editorial.css', 'atlas.css')
 ASSET_TYPES = {'.js', '.css', '.json', '.svg', '.ico', '.png', '.jpg', '.jpeg', '.webp', '.avif',
                '.gif', '.ttf', '.woff', '.woff2', '.otf', '.txt', '.license', '.pdf'}
@@ -114,7 +114,7 @@ def catalog_images(value):
 
 def add_metadata(text, filename, config, base, fallback, description_override=None):
     info = page_info(text)
-    canonical = urljoin(base, public_route('about.html' if filename == 'work.html' else filename))
+    canonical = urljoin(base, public_route(filename))
     image = next((p for p in info.images if p.get('id') in {'hero-photo', 'collection-cover-photo'}), fallback)
     image_url = urljoin(base, image['src'])
     title = info.title.strip() or config['name']
@@ -130,7 +130,7 @@ def add_metadata(text, filename, config, base, fallback, description_override=No
         ('name', 'twitter:description', description), ('name', 'twitter:image', image_url),
         ('name', 'twitter:image:alt', image.get('alt', config['name'] + ' photography')),
         ('name', 'description', description),
-        ('name', 'robots', 'noindex,follow' if filename in {'work.html', '404.html'} else 'index,follow'),
+        ('name', 'robots', 'noindex,follow' if filename == '404.html' else 'index,follow'),
     ]
     text = re.sub(r'<link\b(?=[^>]*\brel=["\']canonical["\'])[^>]*>', '', text, flags=re.I)
     text = re.sub(r'<meta\b(?=[^>]*(?:property=["\']og:|name=["\'](?:twitter:|(?:robots|description)["\'])))[^>]*>', '', text, flags=re.I)
@@ -223,17 +223,13 @@ def stage_site(root, stage, base_url=None):
         target.write_text(clean_html(text, name))
         if destination != name:
             redirect = redirect_html(name)
-            route = public_route('about.html' if name == 'work.html' else name)
+            route = public_route(name)
             redirect = redirect.replace('rel="canonical" href="' + route + '"', 'rel="canonical" href="' + urljoin(base, route) + '"')
             p.write_text(redirect)
-            for old_route in legacy_routes(name):
-                legacy = stage / old_route.lstrip('/') / 'index.html'
-                legacy.parent.mkdir(parents=True, exist_ok=True)
-                legacy.write_text(redirect)
     namespace = 'http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('', namespace)
     sitemap = ET.Element('{' + namespace + '}urlset')
-    for name in sorted(pages - {'work.html', '404.html'}):
+    for name in sorted(pages - {'404.html'}):
         node = ET.SubElement(sitemap, '{' + namespace + '}url')
         ET.SubElement(node, '{' + namespace + '}loc').text = urljoin(base, public_route(name))
     ET.ElementTree(sitemap).write(stage / 'sitemap.xml', encoding='utf-8', xml_declaration=True)

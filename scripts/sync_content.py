@@ -153,6 +153,44 @@ def rows_for(folder, assets=None):
     return sorted(rows, key=lambda row: row[0])
 
 
+def series_presentation(config, photo_ids):
+    """Validate editorial notes without changing the shared photograph metadata."""
+    if not isinstance(config, dict) or config.get('layout') not in {'typology', 'sequence'}:
+        raise ContentError('series: layout must be typology or sequence')
+    notes = config.get('notes')
+    if not isinstance(notes, dict):
+        raise ContentError('series: notes must be an object keyed by photograph ID')
+    if set(notes) != set(photo_ids):
+        raise ContentError('series: notes must match the included photograph IDs exactly')
+    for photo_id, note in notes.items():
+        if not isinstance(note, dict) or any(not isinstance(note.get(key), str) or not note[key].strip()
+                                              for key in ('title', 'caption', 'section')):
+            raise ContentError(f'series: {photo_id} requires text title, caption, and section')
+    result = dict(layout=config['layout'], notes={photo_id: {key: notes[photo_id][key].strip()
+                  for key in ('title', 'caption', 'section')} for photo_id in photo_ids})
+    if 'pairs' in config:
+        pairs, assigned = config['pairs'], set()
+        if not isinstance(pairs, list):
+            raise ContentError('series: pairs must be a list')
+        result['pairs'] = []
+        for pair in pairs:
+            if not isinstance(pair, dict):
+                raise ContentError('series: each pair must be an object')
+            ids = pair.get('photoIds')
+            if (not isinstance(ids, list) or len(ids) != 2
+                    or any(not isinstance(i, str) or i not in photo_ids for i in ids)
+                    or len(set(ids)) != 2 or assigned.intersection(ids)):
+                raise ContentError('series: pairs require two unique, included photos used only once')
+            start = photo_ids.index(ids[0])
+            if photo_ids[start:start + 2] != ids:
+                raise ContentError('series: paired photos must be adjacent and in sequence order')
+            if any(not isinstance(pair.get(k), str) or not pair[k].strip() for k in ('title', 'caption')):
+                raise ContentError('series: pairs require a title and shared caption')
+            assigned.update(ids)
+            result['pairs'].append(dict(photoIds=ids, title=pair['title'].strip(), caption=pair['caption'].strip()))
+    return result
+
+
 def album_presentation(config, photo_ids):
     """Validate a curated introduction without changing country membership."""
     if not isinstance(config, dict):
@@ -451,14 +489,17 @@ def sync(root=ROOT):
                 photo = resolved[identity]
                 photo['collections'].append(category)
                 photo['collectionOrder'][category] = index
+            series = series_presentation(config['series'], [resolved[identity]['id'] for identity in profile['entries']]) if 'series' in config else None
             cover = cover_for(profile)
             label = config.get('label', 'PHOTOGRAPHS / ' + title.upper())
             description = config.get('description', '')
             values = dict(title=title, category=category, description=description, label=label,
                           cover=cover.get('largeSrc') or cover['src'], cover_id=cover['id'],
-                          cover_alt=cover['title'],
+                          cover_alt=series['notes'][cover['id']]['title'] if series and cover['id'] in series['notes'] else cover['title'],
                           cover_place=', '.join(filter(None, (cover['title'], cover.get('city') or cover['location'], cover['country']) if category == 'World Landmarks' else (cover['title'], cover['city']) if cover.get('city') else (cover['location'], cover['country']))))
             render_page(profile, values, 'templates/manual-gallery.html')
+            if 'listed' in config and not isinstance(config['listed'], bool):
+                raise ContentError(f'{profile["folder"]}: listed must be true or false')
             if 'featured' in config and not isinstance(config['featured'], bool):
                 raise ContentError(f'{profile["folder"]}: featured must be true or false')
             try:
@@ -469,7 +510,7 @@ def sync(root=ROOT):
                 raise ContentError(f'{profile["folder"]}: featured_order must be numeric') from error
             cards.append(dict(category=category, title=title, displayTitle=title, description=description,
                               label=label, page=profile['page'], photo=cover['id'],
-                              featured=config.get('featured', True), order=feature_order))
+                              featured=config.get('featured', True), listed=config.get('listed', True), series=series, order=feature_order))
         elif profile['kind'] == 'country':
             name = profile['title']
             if name in albums:
