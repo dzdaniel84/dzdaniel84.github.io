@@ -1,11 +1,12 @@
 {
   "title": "Burning Man",
   "category": "Burning Man",
-  "label": "CAPTURING THE SPIRIT OF THE PLAYA",
+  "label": "REFLECTIONS ON A WEEK IN BLACK ROCK CITY",
   "description": "Below is a collection of some of my favorite photographs from Burning Man 2024.",
   "page": "burning-man.html",
   "cover": "burning-man-01.jpeg",
-  "featured": true,
+  "featured": false,
   "featured_order": 5,
-  "template": "templates/migrated/burning-man.html"
+  "template": "templates/migrated/burning-man.html",
+  "listed": true
 }

@@ -1,0 +1,147 @@
+{
+  "title": "Facing the Street",
+  "category": "Facing the Street",
+  "label": "FACADES / RHYTHM / LOCAL CHARACTER",
+  "description": "Rows of windows, painted shutters, shop signs and projecting marquees. These photographs look squarely at the buildings facing the street, following repeated shapes and the details that distinguish one place from another.",
+  "page": "facing-the-street.html",
+  "cover": "photos-65161ce2-4fdf-4d01-87dc-e1b3a1548cb3.jpg",
+  "featured": true,
+  "listed": true,
+  "featured_order": -3,
+  "template": "templates/series-gallery.html",
+  "series": {
+    "layout": "typology",
+    "notes": {
+      "singapore-063": {
+        "title": "Three colors, one rhythm",
+        "caption": "Blue, yellow and pink facades repeat the same shuttered windows.",
+        "section": "Residential Rhythms"
+      },
+      "photos-d02ed4b8-48f8-4e1c-8486-7e8d8d587e88": {
+        "title": "Low roofs, close neighbors",
+        "caption": "Dark wood and pale walls join beneath a run of low tiled roofs.",
+        "section": "Residential Rhythms"
+      },
+      "photos-611687b7-9db0-4dea-a1b5-1be2c4b2cbff": {
+        "title": "Bays above Newbury Street",
+        "caption": "Projecting brownstone bays repeat above the shopfronts on Newbury Street.",
+        "section": "Residential Rhythms"
+      },
+      "photos-fae45a31-2056-482a-87f9-e5bc3b0334e8": {
+        "title": "Windows and stoops",
+        "caption": "A row of warm stone fronts is crossed by bare branches and a parked car.",
+        "section": "Residential Rhythms"
+      },
+      "photos-c4912ccb-d460-4c28-9706-cb00cd4ded2b": {
+        "title": "Tiles above the harbor",
+        "caption": "Red and dark tiled roofs step above colorful facades and waterfront cafes.",
+        "section": "Rooflines"
+      },
+      "photos-cd2b6272-813b-4230-bedf-0d60889c6de2": {
+        "title": "Gables in a row",
+        "caption": "Pointed wooden fronts in red, yellow and ochre line the wet pavement.",
+        "section": "Rooflines"
+      },
+      "photos-490cd3d3-c2f8-4b29-8760-0fcbb0fe2f06": {
+        "title": "A changing skyline",
+        "caption": "Narrow fronts alternate flat parapets, dormers and curved gables above the shops.",
+        "section": "Rooflines"
+      },
+      "photos-57b7c9a7-7f56-434d-8e88-c3d9bc800ed0": {
+        "title": "Gables and gold",
+        "caption": "Stepped and curved stone gables rise above the square, topped with gilded figures.",
+        "section": "Rooflines"
+      },
+      "photos-8480d78c-d65c-4c8a-b645-b89c0efc0492": {
+        "title": "Above the shop signs",
+        "caption": "Red shutters and patterned masonry sit above a crowded band of signs.",
+        "section": "Working fronts"
+      },
+      "photos-9d8e89c1-8955-4657-840b-580170548b08": {
+        "title": "Small fronts, tall neighbors",
+        "caption": "Restaurant signs and awnings line a low row beneath taller city buildings.",
+        "section": "Working fronts"
+      },
+      "photos-e55fd8d8-1abe-4b0b-a118-64fd426baae2": {
+        "title": "Adler’s and its neighbors",
+        "caption": "Ornamented facades rise above shop signs, crossed by overhead wires.",
+        "section": "Working fronts"
+      },
+      "photos-addbdf7a-77cb-4caf-b90d-1b0782f0c019": {
+        "title": "Brickwork above the shops",
+        "caption": "Narrow brick fronts and pale stone trim rise above colorful shop windows.",
+        "section": "Working fronts"
+      },
+      "photos-2de6f8c7-8d65-4ee9-b20b-f3d454a6ad9e": {
+        "title": "Shutters above the shops",
+        "caption": "Wooden shutters and iron balconies sit above small shops on a sunlit square.",
+        "section": "Working fronts"
+      },
+      "photos-deac6cff-fa0f-40ca-bac8-bf80ee78488a": {
+        "title": "Turquoise and lilac",
+        "caption": "Potted plants gather below barred windows on a turquoise and lilac frontage.",
+        "section": "Shopfronts"
+      },
+      "mexico-018": {
+        "title": "Red lettering",
+        "caption": "Red lettering runs across a small shopfront.",
+        "section": "Shopfronts"
+      },
+      "photos-8d549ab8-ed83-4ceb-94ec-1b7676446d57": {
+        "title": "Blue below ochre",
+        "caption": "A striped awning shades a blue shopfront beneath an ochre wall.",
+        "section": "Shopfronts"
+      },
+      "photos-11b2628a-e8a5-42f7-a389-641f23ad7954": {
+        "title": "Red door",
+        "caption": "A deep red doorway anchors a gray stone shopfront.",
+        "section": "Shopfronts"
+      },
+      "france-002": {
+        "title": "Le Petit Bistrot",
+        "caption": "A pale awning and a dark entrance sit beneath tall windows and balconies.",
+        "section": "Shopfronts"
+      },
+      "photos-7c4aca58-2ad9-4837-851b-508d5958793c": {
+        "title": "Warm window, falling snow",
+        "caption": "Warm light spills from a small shop beneath deep roof snow as flakes sweep across the street.",
+        "section": "Shopfronts"
+      },
+      "photos-6b2a63a7-a5e7-4338-88d9-0cf1511ed050": {
+        "title": "Lensic marquee",
+        "caption": "Opened in 1931 for movies and vaudeville, the Lensic brought a Spanish-style movie palace to Santa Fe. Its sculpted crest, intricate parapet and small decorative openings turn the broad stucco facade into an elaborate frame for the marquee.",
+        "section": "Theater Façades"
+      },
+      "photos-32374d8b-4686-4981-aab6-6bb5cf94cd4e": {
+        "title": "Elsinore Theatre",
+        "caption": "The Elsinore opened in 1926 for silent films and vaudeville, taking its name from the castle in Shakespeare’s Hamlet. Its Gothic and Tudor influences appear in pointed stained-glass windows, pale tracery and a tower-like central facade above the marquee.",
+        "section": "Theater Façades"
+      },
+      "photos-76c1fe13-f39a-4893-959b-e7884452f436": {
+        "title": "Boulder Theater",
+        "caption": "Boulder Theater took its Art Deco form in 1936, succeeding the Curran Opera House on this site. Vertical panels of multicolored terracotta spread into fan-shaped sunbursts above the projecting marquee, bringing vivid color and upward movement to the stucco facade.",
+        "section": "Theater Façades"
+      },
+      "photos-d95c6b5d-000e-4a36-9ede-61464d13f40e": {
+        "title": "Tower Theatre",
+        "caption": "Opened in 1940, Bend’s Tower Theatre uses Streamline Moderne geometry to draw attention from the street. Its namesake sign rises roughly 40 feet above the building; neon originally traced a continuous route down the facade, across the marquee and toward the entrance.",
+        "section": "Theater Façades"
+      },
+      "photos-9b5ba48e-23b3-484e-95a8-5d00d9fb42fe": {
+        "title": "Nickelodeon",
+        "caption": "The Nickelodeon opened in 1969 in a former bakery, with a cinema designed by architect John Elphick. Its low white-brick frontage and compact projecting marquee offer a modest counterpoint to the ornate movie palaces elsewhere in this series.",
+        "section": "Theater Façades"
+      },
+      "united-states-portland-006": {
+        "title": "Star at twilight",
+        "caption": "Opened as the Princess in 1911 and renamed the Star in 1939, this small theater later hosted burlesque, adult films and live music. A curved brick parapet and arched upper window frame the entrance, while red neon makes the projecting marquee the focus after dark.",
+        "section": "Theater Façades"
+      },
+      "photos-c21b80fd-bfea-4356-ac1c-ae1bd3af554c": {
+        "title": "Saenger at dusk",
+        "caption": "Emile Weil designed Mobile’s Saenger for silent movies and vaudeville; it opened in 1927. Its French Renaissance ornament includes a sculpted arch above the entrance and urns along the parapet, giving the brick frontage the theatrical grandeur of a palace.",
+        "section": "Theater Façades"
+      }
+    }
+  }
+}

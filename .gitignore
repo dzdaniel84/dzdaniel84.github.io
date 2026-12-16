@@ -51,3 +51,10 @@ outputs/
 /world-landmarks.html
 
 /airports.html
+
+# Pilot series pages are regenerated from their gallery configuration.
+/facing-the-street.html
+/rooms-for-looking-up.html
+/at-street-level.html
+
+/american-towns-and-cities.html

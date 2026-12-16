@@ -5,7 +5,8 @@
   "description": "Whenever I visit a city, I find immense joy in exploring the local metro system.",
   "page": "metros.html",
   "cover": "metro-the-loop-cover.jpeg",
-  "featured": true,
+  "featured": false,
   "featured_order": 1,
-  "template": "templates/migrated/metros.html"
+  "template": "templates/migrated/metros.html",
+  "listed": true
 }

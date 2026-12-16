@@ -677,3 +677,121 @@ html[data-theme="light"] :is([data-category="Metros"],[data-category="Airports"]
 
 .collection-editorial .hide-photo-captions .tile-caption,
 .hide-photo-captions .filmstrip-drawer button>span{display:none}
+
+/* Editorial projects preserve the whole photograph, from the cover to the sequence. */
+.directory-heading{font:400 12px/1.5 var(--sans);letter-spacing:1.5px;text-transform:uppercase;margin:8px 0 24px;color:var(--muted)}
+.directory-subject-heading{margin-top:64px}
+.photography-page .directory-series{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.photography-page .directory-subjects{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 22px}
+.photography-page .directory-series .story,.photography-page .directory-subjects .story{display:block;margin:0;min-width:0}
+.photography-page .directory-series .story-img{height:300px;display:flex;align-items:center;background:var(--paper)}
+.photography-page .directory-subjects .story-img{height:175px;display:flex;align-items:center}
+.photography-page .directory-series .story:nth-child(n) img,.photography-page .directory-subjects .story:nth-child(n) img,.story.story-series:nth-child(n) img{width:100%;height:100%;object-fit:contain;aspect-ratio:auto}
+.story.story-series .story-img{height:300px;display:flex;align-items:center}
+.photography-page .directory-series .story h3{font-size:29px}
+.photography-page .directory-subjects .story h3{font-size:22px}
+.photography-page .directory-subjects .story p{display:none}
+.series-page .collection-cover{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:center;gap:36px;height:auto;min-height:0;max-height:none;padding:48px max(36px,calc((100vw - 1320px)/2));background:var(--paper);color:var(--ink);overflow:visible}
+.series-page .collection-cover:after{display:none}
+.series-page .collection-cover-media{position:relative;inset:auto;width:100%;height:auto;grid-row:1/3}
+.series-page .collection-cover-media img{height:auto;width:100%;max-height:72svh;object-fit:contain}
+.series-page .collection-cover-type{position:static;align-self:end}
+.series-page .collection-cover-type h1{font-size:clamp(36px,4.8vw,70px);letter-spacing:-1.5px}
+.series-page .collection-cover-type a{border-color:var(--muted)}
+.series-page .collection-cover-type a:hover{color:var(--accent)}
+.series-page .collection-cover-location{position:static;align-self:start;color:var(--muted);line-height:1.7}
+.series-page .collection-grid.series-sequence{display:block;columns:unset}
+.series-section{margin-bottom:76px}
+.series-section>h2{font:400 14px/1.6 var(--sans);letter-spacing:1px;padding:0 0 18px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.series-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:45px 36px;align-items:start}
+.series-typology .series-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 26px}
+.series-frame{margin:0;min-width:0}
+.series-frame.series-wide{grid-column:1/-1}
+.series-page .series-frame .gallery-photo{margin:0;padding:0;width:100%}
+.series-page .series-frame.portrait{padding:0 10%}
+.series-page .series-typology .series-frame{padding:0}
+.series-frame img{display:block;height:auto;width:100%;object-fit:contain}
+.series-frame figcaption{display:block;margin-top:14px;line-height:1.7;text-align:left}
+.series-photo-title{display:block;font-size:13px}
+.series-photo-caption{display:block;font-size:12px;color:var(--muted);margin-top:5px}
+.series-photo-place{display:block;font-size:10px;color:var(--muted);margin-top:7px}
+.series-related,#series-related{display:flex;flex-wrap:wrap;gap:18px 30px}
+.series-related{border-top:1px solid var(--line);padding-bottom:35px}
+#series-related{flex-basis:100%}
+@media(max-width:1000px){
+ .photography-page .directory-series{gap:22px}
+ .photography-page .directory-series .story h3{font-size:24px}
+ .photography-page .directory-subjects{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .series-page .collection-cover{gap:24px;padding:36px 32px}
+ .series-typology .series-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+ .photography-page .directory-series{grid-template-columns:minmax(0,1fr);gap:38px}
+ .photography-page .directory-series .story-img,.story.story-series .story-img{height:300px}
+ .photography-page .directory-subjects{gap:28px 16px}
+ .photography-page .directory-subjects .story-img{height:140px}
+ .photography-page .directory-subjects .story h3{font-size:20px}
+ .photography-page .directory-subjects .story-meta{font-size:8px;letter-spacing:.6px}
+ .directory-subject-heading{margin-top:48px}
+ .series-page .collection-cover{grid-template-columns:minmax(0,1fr);padding:24px 18px;gap:20px}
+ .series-page .collection-cover-media{grid-row:auto}
+ .series-page .collection-cover-media img{max-height:65svh}
+ .series-page .collection-cover-type h1{font-size:40px}
+ .series-page .collection-cover-location{margin-top:-8px}
+ .series-page .collection-intro{display:block;padding:32px 0 40px}
+ .series-page .collection-intro p{margin-top:22px}
+ .series-photo-grid{grid-template-columns:minmax(0,1fr);gap:32px}
+ .series-typology .series-photo-grid{gap:28px 16px}
+ .series-frame.series-wide{grid-column:auto}
+ .series-page .series-frame.portrait{padding:0 6%}
+ .series-section{margin-bottom:48px}
+ .series-section>h2{margin-bottom:22px}
+ .series-photo-title{font-size:12px}
+ .series-photo-caption{font-size:11px}
+}
+
+.story.story-series p{display:block;font-size:12px;line-height:1.8;color:var(--muted);margin-top:12px}
+
+/* Photo essays: one photograph and its story at a time. */
+.essay-page #collection-grid{max-width:1000px;margin-inline:auto}
+.essay-page #collection-grid .series-photo-grid{grid-template-columns:minmax(0,1fr);gap:64px}
+.essay-page #collection-grid .series-frame{grid-column:1/-1}
+.essay-page #collection-grid figcaption{max-width:720px;margin:20px auto 0}
+.essay-page #collection-grid .series-photo-title{font-size:20px;line-height:1.4}
+.essay-page #collection-grid .series-photo-caption{font-size:15px;line-height:1.85;margin-top:10px}
+.essay-page #collection-grid .series-photo-place{font-size:11px}
+@media(max-width:650px){
+ .essay-page #collection-grid .series-photo-grid{gap:44px}
+ .essay-page #collection-grid figcaption{margin-top:16px}
+ .essay-page #collection-grid .series-photo-title{font-size:18px}
+ .essay-page #collection-grid .series-photo-caption{font-size:14px;line-height:1.8}
+}
+
+/* Essay introductions accompany their cover photographs. */
+.essay-page .collection-cover-type{align-self:center}
+.essay-introduction{font-size:14px;line-height:1.85;white-space:pre-line;margin-top:26px;max-width:580px;color:var(--muted)}
+.essay-page .collection-cover-location{display:none}
+.essay-page .collection-back{display:inline-block;margin:28px 0 40px}
+@media(max-width:650px){
+ .essay-page .collection-cover-type h1{font-size:40px}
+ .essay-introduction{font-size:14px;line-height:1.8;margin-top:22px}
+ .essay-page .collection-back{margin:16px 0 28px}
+}
+
+/* An editorial comparison keeps two photographs with one shared caption. */
+.series-pair{grid-column:1/-1}
+.series-pair-images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:center}
+.series-page .series-pair .gallery-photo{transform:none;opacity:1}
+.series-pair-images img{width:100%;height:auto;object-fit:contain}
+.series-pair figcaption{max-width:720px;margin:20px auto 0}
+.series-pair .series-photo-caption{font-size:14px;line-height:1.8}
+@media(max-width:650px){.series-pair-images{gap:12px}}
+
+/* Justified rows preserve photograph proportions and reading order. */
+.series-page .series-justified .series-photo-grid{display:block}
+.series-justified-row{display:flex;align-items:flex-start;gap:26px;margin-bottom:36px}
+.series-justified-row:last-child{margin-bottom:0}
+.series-page .series-justified .series-frame{flex:none;max-width:100%;padding:0;grid-column:auto}
+.series-page .series-justified .gallery-photo{opacity:1;transform:none}
+@media(max-width:1000px){.series-justified-row{gap:20px}}
+@media(max-width:650px){.series-justified-row{justify-content:center;margin-bottom:32px}}

@@ -93,11 +93,12 @@ class PublicBuildTests(unittest.TestCase):
         self.assertIn('name="description" content="Photographs."', page)
         self.assertIn('Rain &amp; light', page)
         self.assertIn('content="noindex,follow"', (output / '404.html').read_text())
-        self.assertIn('canonical" href="https://new.example/about/"', (output / 'work.html').read_text())
+        self.assertFalse((output / 'work.html').exists())
+        self.assertFalse((output / 'work/index.html').exists())
         urls = [node.text for node in ET.parse(output / 'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
         self.assertNotIn('https://new.example/404.html', urls)
         self.assertNotIn('https://new.example/work.html', urls)
-        self.assertEqual(len(urls), len(PAGES) - 2)
+        self.assertEqual(len(urls), len(PAGES) - 1)
         self.assertIn('https://new.example/sitemap.xml', (output / 'robots.txt').read_text())
 
     def test_missing_asset_preserves_the_last_valid_artifact(self):
@@ -151,7 +152,7 @@ class PublicBuildTests(unittest.TestCase):
         self.assertTrue(list((self.root / '_site/generated/thumbnails').rglob('*.webp')))
         self.assertFalse(list((self.root / '_site/generated/thumbnails').rglob('*.json')))
 
-    def test_clean_routes_support_direct_loads_and_legacy_bookmarks(self):
+    def test_clean_routes_exclude_retired_aliases(self):
         self.catalog['countryAlbums'] = [dict(name='Norway', page='country-norway.html')]
         self.catalog['galleries'] = [dict(page='cityscapes.html')]
         (self.root / 'generated/content.json').write_text(json.dumps(self.catalog))
@@ -164,8 +165,8 @@ class PublicBuildTests(unittest.TestCase):
         self.assertIn('<base href="/">', page)
         self.assertIn('href="/world-albums/norway/#main"', page)
         self.assertIn('0;url=/world-albums/norway/', (output / 'country-norway.html').read_text())
-        self.assertIn('0;url=/world-albums/norway/', (output / 'norway/index.html').read_text())
-        self.assertIn('0;url=/world-albums/', (output / 'country-albums/index.html').read_text())
+        self.assertFalse((output / 'norway/index.html').exists())
+        self.assertFalse((output / 'country-albums/index.html').exists())
         catalog = json.loads((output / 'generated/content.json').read_text())
         self.assertEqual(catalog['countryAlbums'][0]['page'], '/world-albums/norway/')
         self.assertEqual(catalog['galleries'][0]['page'], '/cityscapes/')
